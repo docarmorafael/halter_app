@@ -1,0 +1,21 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.log
+
+# Backups e dados pessoais do Halter
+halter-backup-*.json
+
+# Arquivos de ambiente
+.env
+.env.*
+!.env.example
