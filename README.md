@@ -12,7 +12,8 @@
   Como mencionado anteriormente, o Halter não contará com nenhum plano premium ou recursos pagos. Por isso, doações voluntárias de usuários que acreditam no projeto serão muito bem-vindas e contribuirão diretamente para incentivar sua manutenção e evolução contínua. Qualquer contribuição, independentemente do valor, será de grande ajuda.
   
   Além disso, sintam-se à vontade para utilizar o Halter e explorar seus recursos sem restrições. Não deixem de compartilhar suas avaliações, sugestões e críticas. Todo feedback é importante e contribuirá para o aprimoramento do aplicativo.
-Agradecemos pelo apoio, pela confiança e pelo tempo dedicado ao projeto!
+
+	Agradecemos pelo apoio, pela confiança e pelo tempo dedicado ao projeto!
 
 Atenciosamente, 
-Equipe Halter
+Equipe Halter.
