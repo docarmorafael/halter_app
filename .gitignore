@@ -1,21 +1,54 @@
+
+# ==========================================
+# HALTER - Git Ignore
+# Licença: GNU AGPL v3.0
+# ==========================================
+
 # Sistema operacional
 .DS_Store
+.DS_Store?
 Thumbs.db
-desktop.ini
+Desktop.ini
 
 # Editores e IDEs
-.vscode/
+.vscode/*
+!.vscode/extensions.json
 .idea/
+*.swp
+*.swo
+*~
 
 # Arquivos temporários
 *.tmp
 *.temp
+*.bak
+*.old
+*.orig
+
+# Logs
 *.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
 
-# Backups e dados pessoais do Halter
-halter-backup-*.json
+# Dependências (caso o projeto evolua para Node.js)
+node_modules/
 
-# Arquivos de ambiente
+# Diretórios de compilação e distribuição
+dist/
+build/
+coverage/
+
+# Variáveis de ambiente e segredos
 .env
 .env.*
 !.env.example
+
+# Backups pessoais gerados pelo Halter
+halter-backup-*.json
+meu-treino-backup-*.json
+
+# Arquivos de cache
+.cache/
+.parcel-cache/
+.vite/
