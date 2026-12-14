@@ -13,7 +13,7 @@
   
   Além disso, sintam-se à vontade para utilizar o Halter e explorar seus recursos sem restrições. Não deixem de compartilhar suas avaliações, sugestões e críticas. Todo feedback é importante e contribuirá para o aprimoramento do aplicativo.
 
-	Agradecemos pelo apoio, pela confiança e pelo tempo dedicado ao projeto!
+Agradecemos pelo apoio, pela confiança e pelo tempo dedicado ao projeto!
 
 Atenciosamente, 
 Equipe Halter.
